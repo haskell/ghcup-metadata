@@ -9838,6 +9838,126 @@ ghcupDownloads:
               dlSubdir: haskell-language-server-2.15.0.0
               dlHash: 505e9800c4c5cac0ece4e04a89f66105524c3b0df0e185931ba47ad41a78b95c
               dlInstallSpec: *hls-install-spec-make
+  hdb:
+    toolDetails:
+      toolHomepage: "https://github.com/well-typed/haskell-debugger"
+      toolRepository: "https://github.com/well-typed/haskell-debugger"
+      toolDescription: "A step-through debugger for Haskell (hdb), built on the GHC API and the Debug Adapter Protocol"
+      toolAuthor: "Well-Typed"
+      toolLicense: "BSD-3"
+    toolVersions:
+      0.15.0.0:
+        viTags:
+          - Latest
+          - Recommended
+        viPostInstall: |
+          hdb needs a matching GHC (9.14.1) to be installed, e.g.:
+            ghcup install ghc 9.14.1
+          or set GHC_BIN/GHC_LIBDIR to point at one.
+        viArch:
+          A_64:
+            Linux_Debian:
+              "( >= 10 && < 11 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-deb10.tar.gz
+                dlHash: 2e68014770e437bcfba7475788e4c96a04f84a80753716f5b8fb2e7e7c49d964
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-deb10
+                dlInstallSpec: &hdb-install-spec1
+                  exeRules:
+                    - installSource: "hdb"
+                      installDest: "hdb"
+                    - installSource: "bin/hdb"
+                      installDest: "bin/hdb"
+                  exeSymLinked:
+                    - linkName: "hdb-${PKGVER}"
+                      pVPMajorLinks: false
+                      setName: "hdb"
+                      target: "hdb"
+                  dataRules:
+                    - installPattern: ["lib/**"]
+                  preserveMtimes: false
+              "( >= 11 && < 12 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-deb11.tar.gz
+                dlHash: 2d05eeae6999c07754b877b093293548e200669dca13e5411383c32e23049a39
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-deb11
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 12 && < 13 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-deb12.tar.gz
+                dlHash: 2850e76a3f4e19eeae496a6f4ed6e9f7072e058ae52a201de85bea03bd61aa80
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-deb12
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 13 && < 14 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-deb13.tar.gz
+                dlHash: 85f78ed24d4bc5d88f8232d57248d8f24327155f57d2c8fe15ca95ca775e742d
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-deb13
+                dlInstallSpec: *hdb-install-spec1
+            Linux_Fedora:
+              "( >= 33 && < 40 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-fedora33.tar.gz
+                dlHash: 06549173568fb614ef09d51459c3db1aac15d650eab5df39df367691e2437a1a
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-fedora33
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 40 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-fedora40.tar.gz
+                dlHash: 9ce64da1505ebe3e1543145f1c06c5427e3ab182044c920aa89846a3377390e1
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-fedora40
+                dlInstallSpec: *hdb-install-spec1
+            Linux_Mint:
+              "( >= 20.2 && < 21 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-mint202.tar.gz
+                dlHash: de8add8f2edd1b02d361f905db326cc507674581fd4e0c397004946b469baf94
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-mint202
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 21 && < 22 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-mint213.tar.gz
+                dlHash: 91a14f02d4f82b119b4566adcace473b4e7f50b4cf67c50680878e0f9f95bf6f
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-mint213
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 22 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-mint222.tar.gz
+                dlHash: 60e53d87bbdfac8f4f6e9ec90ede5270d38e49ccb107b20efd47c679b67f0b0d
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-mint222
+                dlInstallSpec: *hdb-install-spec1
+            Linux_Ubuntu:
+              "( >= 20.04 && < 22.04 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-ubuntu2004.tar.gz
+                dlHash: 8c17e5d6ef27121e87ace18d62c8dea001a95914e8b5208db891aa4231c02183
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-ubuntu2004
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 22.04 && < 24.04 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-ubuntu2204.tar.gz
+                dlHash: 533ffd4b8dda8c323037f0074f0e5842049eec84e75c27c1c555ed3dbd4ae216
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-ubuntu2204
+                dlInstallSpec: *hdb-install-spec1
+              "( >= 24.04 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-ubuntu2404.tar.gz
+                dlHash: d61196f590e20eb155f5ca288f5c9c2ebf2b4a82675c574b59299b599f21d243
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-ubuntu2404
+                dlInstallSpec: *hdb-install-spec1
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-linux-unknown.tar.gz
+                dlHash: dd09da4c207812fd23282532917d49f6742614b67009d6daa24397eb125b34f1
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-linux-unknown
+                dlInstallSpec: *hdb-install-spec1
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-x86_64-apple-darwin.tar.gz
+                dlHash: 164846788ac6171af2a6675b2191729e54cce5b4eb72e6e8cc9869afc230a256
+                dlSubdir: hdb-0.15.0.0-ghcup-x86_64-apple-darwin
+                dlInstallSpec: *hdb-install-spec1
+          A_ARM64:
+            Linux_Ubuntu:
+              "( >= 24.04 )":
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-aarch64-linux-ubuntu2404.tar.gz
+                dlHash: dd59300988b36af26d06773370662bb001c725b2b02e818fba3a0a5029371344
+                dlSubdir: hdb-0.15.0.0-ghcup-aarch64-linux-ubuntu2404
+                dlInstallSpec: *hdb-install-spec1
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/well-typed/haskell-debugger/releases/download/v0.15.0.0/hdb-0.15.0.0-ghcup-aarch64-apple-darwin.tar.gz
+                dlHash: f2bda628ba249f0af7cbfe7893da3bc2a88842021f72f0b2283ac4f2e9b2037b
+                dlSubdir: hdb-0.15.0.0-ghcup-aarch64-apple-darwin
+                dlInstallSpec: *hdb-install-spec1
   Stack:
     2.5.1:
       viTags:
