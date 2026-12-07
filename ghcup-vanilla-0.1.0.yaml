@@ -7170,53 +7170,53 @@ ghcupDownloads:
       toolContact: "hasufell@posteo.de"
       toolLicense: "LGPL-3.0"
     toolVersions:
-      0.2.7.0:
+      0.2.7.1:
         viTags:
         - Recommended
         - Latest
-        viChangeLog: https://github.com/haskell/ghcup-hs/blob/master/CHANGELOG.md
+        viChangeLog: https://codeberg.org/haskell/ghcup-hs/src/branch/master/CHANGELOG.md
         viSourceDL:
-          dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/ghcup-0.2.7.0-src.tar.gz
-          dlSubdir: ghcup-0.2.7.0
-          dlHash: 32d05d0a878a31e0ccdbdb6767dc4c2d1940330a9e9e1c477e0db3858825f168
+          dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/ghcup-0.2.7.1-src.tar.gz
+          dlSubdir: ghcup-0.2.7.1
+          dlHash: 9593e583bd46b9d60c714e9c9365b32d45408b9be63811afe0d21e38d0178351
         viArch:
           A_64:
             Linux_UnknownLinux:
               unknown_versioning: &ghcup-64
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/x86_64-linux-ghcup-0.2.7.0
-                dlHash: 0b5ec529d12eb06cd258d9671668be41270cd26c5495f818b50f47bf4356f200
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/x86_64-linux-ghcup-0.2.7.1
+                dlHash: d083ff040b5113d65189f2ee1e86d71ce6561c12d270cddb225a4d788a79d0cc
             Darwin:
               unknown_versioning:
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/x86_64-apple-darwin-ghcup-0.2.7.0
-                dlHash: 576471b39e1de3b0a371069c497d2de051d20ba775678d9809fbd85be7a28fcf
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/x86_64-apple-darwin-ghcup-0.2.7.1
+                dlHash: 618a76a59ffe7a08cfc9ab1ce588edaca0c5c26eeac0d37335df14e530c059b5
             FreeBSD:
               unknown_versioning:
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/x86_64-portbld-freebsd-ghcup-0.2.7.0
-                dlHash: 7bd26f1ab82a18f3f64ad4cfbc9fe31ec34001ec399e72286455dfec771c1de6
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/x86_64-portbld-freebsd-ghcup-0.2.7.1
+                dlHash: 093bbfb60e50f96a776d3f5ef49640b5366eee3a34071f2997bbf43f2fd62d1d
             Windows:
               unknown_versioning:
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/x86_64-mingw64-ghcup-0.2.7.0.exe
-                dlHash: 012ea7e1d2b3d372ef11c2890e8c0414aab84d852c1217aafced41d74919a888
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/x86_64-mingw64-ghcup-0.2.7.1.exe
+                dlHash: d0154ae38867b0ddb73ca9c531fdfa4d17ab83bec91800cb2db4f87d975724a8
             Linux_Alpine:
               unknown_versioning: *ghcup-64
           A_32:
             Linux_UnknownLinux:
               unknown_versioning: &ghcup-32
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/i386-linux-ghcup-0.2.7.0
-                dlHash: 81eeaa6548cd45f826aa1426334b8efd30943f6c02eecd248d26574950fffb30
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/i386-linux-ghcup-0.2.7.1
+                dlHash: d54b4758c0612e6972690ef037c720c69603f094b6e445c43ad30d6d766ab9ed
             Linux_Alpine:
               unknown_versioning: *ghcup-32
           A_ARM64:
             Linux_UnknownLinux:
               unknown_versioning: &ghcup-aarch64
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/aarch64-linux-ghcup-0.2.7.0
-                dlHash: 87529705ac55fba533e27b35127f7e775c49a36dedbaca4e8895e307474997e3
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/aarch64-linux-ghcup-0.2.7.1
+                dlHash: 0b0645c5b5008e1ee86b1f4cf416b4439521694ab79dd80e871b7fc7affd9c76
             Linux_Alpine:
               unknown_versioning: *ghcup-aarch64
             Darwin:
               unknown_versioning:
-                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.0/aarch64-apple-darwin-ghcup-0.2.7.0
-                dlHash: 3ee717cc85f0782d7dcb4a16a8833a2874b981278ec52e2a931a07f00016f469
+                dlUri: https://downloads.haskell.org/~ghcup/0.2.7.1/aarch64-apple-darwin-ghcup-0.2.7.1
+                dlHash: da6d0c9aa71ddb99eacd0c6a0465dae8a68c6641c5a9361eb591ceb61331e1ac
   HLS:
     1.1.0:
       viTags:
