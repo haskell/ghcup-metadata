@@ -645,60 +645,55 @@ ghcupDownloads:
       toolDescription: "Build system, successor to Buck"
       toolLicense: "MIT"
     toolVersions:
-      2026.12.1:
+      2026.10.1:
         viTags:
-          - Latest
           - Recommended
         viArch:
           A_64:
             Linux_UnknownLinux:
               unknown_versioning:
-                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-unknown-linux-gnu.zst
-                dlHash: bee8117b790b6bf39f6c94ae2c4e3a1105db940c2fd4ede2e8624b34acb0d8e8
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-x86_64-unknown-linux-gnu.zst
+                dlOutput: buck2-x86_64-unknown-linux-gnu-2026.10.01.zst
+                dlHash: 828aba01bf80e8ba50ed27d89be86efe0246b3807c3d040e1ea7b4810a55fb78
                 dlInstallSpec:
                   exeRules:
-                    - installSource: "buck2-x86_64-unknown-linux-gnu"
+                    - installSource: "buck2-x86_64-unknown-linux-gnu-2026.10.01"
                       installDest: "bin/buck2"
-                  exeSymLinked:
+                  exeSymLinked: &buck2-exe-syml
                    - linkName: "buck2-${PKGVER}"
                      pVPMajorLinks: false
                      setName: "buck2"
                      target: "bin/buck2"
             Linux_Alpine:
               unknown_versioning:
-                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-unknown-linux-musl.zst
-                dlHash: 77d187802fabc1b7bad1ffd7bb150ed4835b6ad8da326a90542ebb19651495e4
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-x86_64-unknown-linux-musl.zst
+                dlOutput: buck2-x86_64-unknown-linux-musl-2026.10.01.zst
+                dlHash: 11b92ca53712ee36d95cf48b85d3c8c7c804556abc4d2cb25e0c5b9a37d59f11
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-x86_64-unknown-linux-musl"
+                   - installSource: "buck2-x86_64-unknown-linux-musl-2026.10.01"
                      installDest: "bin/buck2"
-                  exeSymLinked:
-                   - linkName: "buck2-${PKGVER}"
-                     pVPMajorLinks: false
-                     setName: "buck2"
-                     target: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
             Darwin:
               unknown_versioning:
-                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-apple-darwin.zst
-                dlHash: d4c0f2f43d70a71e25107849d0bb7e04fa01a8f051a4c6f84efd69a747610d4a
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-x86_64-apple-darwin.zst
+                dlOutput: buck2-x86_64-apple-darwin-2026.10.01.zst
+                dlHash: f01718efb66c83ca21126af39083aa2506a27b35f93714aa7534e9613571ac9d
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-x86_64-apple-darwin"
+                   - installSource: "buck2-x86_64-apple-darwin-2026.10.01"
                      installDest: "bin/buck2"
-                  exeSymLinked:
-                   - linkName: "buck2-${PKGVER}"
-                     pVPMajorLinks: false
-                     setName: "buck2"
-                     target: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
             Windows:
               unknown_versioning:
-                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-pc-windows-msvc.exe.zst
-                dlHash: a7d8010ba158a396cdf76ab7b6cbd4d89ff3bca99f753c9d3760d0129dac1423
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-x86_64-pc-windows-msvc.exe.zst
+                dlOutput: buck2-x86_64-pc-windows-msvc-2026.10.01.exe.zst
+                dlHash: bb4c587da36477c1cba323371833d16fe80cf515958466fba0eee98096a4bd87
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-x86_64-pc-windows-msvc.exe"
+                   - installSource: "buck2-x86_64-pc-windows-msvc-2026.10.01.exe"
                      installDest: "bin/buck2.exe"
-                  exeSymLinked:
+                  exeSymLinked: &buck2-exe-syml-win
                    - linkName: "buck2-${PKGVER}.exe"
                      pVPMajorLinks: false
                      setName: "buck2.exe"
@@ -706,54 +701,126 @@ ghcupDownloads:
           A_ARM64:
             Linux_UnknownLinux:
               unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-aarch64-unknown-linux-gnu.zst
+                dlOutput: buck2-aarch64-unknown-linux-gnu-2026.10.01.zst
+                dlHash: 8df3e94f569b1df74c905e26d18ea6bf6e64f946d0f0cbec90c7398bd33d1861
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-aarch64-unknown-linux-gnu-2026.10.01"
+                     installDest: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-aarch64-unknown-linux-musl.zst
+                dlOutput: buck2-aarch64-unknown-linux-musl-2026.10.01.zst
+                dlHash: acd5cd11c29e2277a04a5a5e7454c0405d63400e06584e015cbb2ece11557434
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-x86_64-unknown-linux-musl-2026.10.01"
+                     installDest: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-aarch64-apple-darwin.zst
+                dlOutput: buck2-aarch64-apple-darwin-2026.10.01.zst
+                dlHash: cf670f779c2a8a50d1ee27ecedd8b6adc008833febf174c616a6a5cf057f5673
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-aarch64-apple-darwin-2026.10.01"
+                     installDest: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
+            Windows:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-10-01/buck2-aarch64-pc-windows-msvc.exe.zst
+                dlOutput: buck2-aarch64-pc-windows-msvc-2026.10.01.exe.zst
+                dlHash: 8b133e292c14b5544ac367cc04e321dd741a1b1ebb7c3390d8fccb0467bef65a
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-aarch64-pc-windows-msvc-2026.10.01.exe"
+                     installDest: "bin/buck2.exe"
+                  exeSymLinked: *buck2-exe-syml-win
+      2026.12.1:
+        viTags:
+          - Latest
+        viArch:
+          A_64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-unknown-linux-gnu.zst
+                dlOutput: buck2-x86_64-unknown-linux-gnu-2026.12.01.zst
+                dlHash: bee8117b790b6bf39f6c94ae2c4e3a1105db940c2fd4ede2e8624b34acb0d8e8
+                dlInstallSpec:
+                  exeRules:
+                    - installSource: "buck2-x86_64-unknown-linux-gnu-2026.12.01"
+                      installDest: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-unknown-linux-musl.zst
+                dlOutput: buck2-x86_64-unknown-linux-musl-2026.12.01.zst
+                dlHash: 77d187802fabc1b7bad1ffd7bb150ed4835b6ad8da326a90542ebb19651495e4
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-x86_64-unknown-linux-musl-2026.12.01"
+                     installDest: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-apple-darwin.zst
+                dlOutput: buck2-x86_64-apple-darwin-2026.12.01.zst
+                dlHash: d4c0f2f43d70a71e25107849d0bb7e04fa01a8f051a4c6f84efd69a747610d4a
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-x86_64-apple-darwin-2026.12.01"
+                     installDest: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
+            Windows:
+              unknown_versioning:
+                dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-x86_64-pc-windows-msvc.exe.zst
+                dlOutput: buck2-x86_64-pc-windows-msvc-2026.12.01.exe.zst
+                dlHash: a7d8010ba158a396cdf76ab7b6cbd4d89ff3bca99f753c9d3760d0129dac1423
+                dlInstallSpec:
+                  exeRules:
+                   - installSource: "buck2-x86_64-pc-windows-msvc-2026.12.01.exe"
+                     installDest: "bin/buck2.exe"
+                  exeSymLinked: *buck2-exe-syml-win
+          A_ARM64:
+            Linux_UnknownLinux:
+              unknown_versioning:
                 dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-aarch64-unknown-linux-gnu.zst
+                dlOutput: buck2-aarch64-unknown-linux-gnu-2026.12.01.zst
                 dlHash: 65aca6adfae6d56642eab59eef1f5cd69f148e8f8bef2eb601a0963674782a1f
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-aarch64-unknown-linux-gnu"
+                   - installSource: "buck2-aarch64-unknown-linux-gnu-2026.12.01"
                      installDest: "bin/buck2"
-                  exeSymLinked:
-                   - linkName: "buck2-${PKGVER}"
-                     pVPMajorLinks: false
-                     setName: "buck2"
-                     target: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
             Linux_Alpine:
               unknown_versioning:
                 dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-aarch64-unknown-linux-musl.zst
+                dlOutput: buck2-aarch64-unknown-linux-musl-2026.12.01.zst
                 dlHash: 04c830e3bd83c28fcb1c3d5b0d60edae699f1f02e61f04ddfdfc59acce91fa5d
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-x86_64-unknown-linux-musl"
+                   - installSource: "buck2-x86_64-unknown-linux-musl-2026.12.01"
                      installDest: "bin/buck2"
-                  exeSymLinked:
-                   - linkName: "buck2-${PKGVER}"
-                     pVPMajorLinks: false
-                     setName: "buck2"
-                     target: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
             Darwin:
               unknown_versioning:
                 dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-aarch64-apple-darwin.zst
                 dlHash: 4bc5ccbb9bb5362391b5009735e6afb30f59b3b22407ddaf5819b566d678f937
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-aarch64-apple-darwin"
+                   - installSource: "buck2-aarch64-apple-darwin-2026.12.01"
                      installDest: "bin/buck2"
-                  exeSymLinked:
-                   - linkName: "buck2-${PKGVER}"
-                     pVPMajorLinks: false
-                     setName: "buck2"
-                     target: "bin/buck2"
+                  exeSymLinked: *buck2-exe-syml
             Windows:
               unknown_versioning:
                 dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-aarch64-pc-windows-msvc.exe.zst
+                dlOutput: buck2-aarch64-pc-windows-msvc-2026.12.01.exe.zst
                 dlHash: 9acbb697495579c1c0dfd4dbc76fbe703c59759bf82f86338b60902689093d6f
                 dlInstallSpec:
                   exeRules:
-                   - installSource: "buck2-aarch64-pc-windows-msvc.exe"
+                   - installSource: "buck2-aarch64-pc-windows-msvc-2026.12.01.exe"
                      installDest: "bin/buck2.exe"
-                  exeSymLinked:
-                   - linkName: "buck2-${PKGVER}.exe"
-                     pVPMajorLinks: false
-                     setName: "buck2.exe"
-                     target: "bin/buck2.exe"
-
+                  exeSymLinked: *buck2-exe-syml-win
