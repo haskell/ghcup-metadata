@@ -11693,3 +11693,113 @@ ghcupDownloads:
                   RegexDir: stack-.*
             Linux_Alpine:
               unknown_versioning: *stack-3111-arm64
+  mhs:
+    toolDetails:
+      toolHomepage: "https://github.com/augustss/MicroHs"
+      toolRepository: "https://github.com/augustss/MicroHs"
+      toolDescription: "Haskell implemented with combinators"
+      toolAuthor: "Lennart Augustsson"
+      toolLicense: "Apache-2.0"
+    toolVersions:
+      0.17.10.0:
+        viTags:
+        - Latest
+        - Recommended
+        viChangeLog: https://github.com/augustss/MicroHs/blob/master/RELEASE-v0.17.0.0.md
+        viArch:
+          A_64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-x86_64-linux.tar.gz
+                dlHash: be3b316e988b78fc75ea64d1df23d898124d522247b8a6a954b079ca2f80d221
+                dlInstallSpec: &mhs-install-spec
+                  exeRules:
+                    - installSource: "bin/mhs"
+                    - installSource: "bin/mhs-lsp"
+                    - installSource: "bin/mcabal"
+                    - installSource: "libexec/cpphs"
+                  exeSymLinked:
+                   - linkName: "mhs-${PKGVER}"
+                     pVPMajorLinks: false
+                     setName: "mhs"
+                     target: "bin/mhs"
+                   - linkName: "mhs-lsp-${PKGVER}"
+                     pVPMajorLinks: false
+                     setName: "mhs-lsp"
+                     target: "bin/mhs-lsp"
+                   - linkName: "mcabal-${PKGVER}"
+                     pVPMajorLinks: false
+                     setName: "mcabal"
+                     target: "bin/mcabal"
+                  dataRules:
+                    - installPattern: ["mhs-*/**"]
+                  preserveMtimes: true
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-x86_64-linux-musl.tar.gz
+                dlHash: 1c4ee7fe8bea188363f1d38944dfddcb6722d34840d45ad376b527589abef728
+                dlInstallSpec: *mhs-install-spec
+            FreeBSD:
+              '>= 15': &mhs-0_17_10_0-freebsd15
+                dlUri: https://downloads.haskell.org/~ghcup/unofficial-bindists/mhs/0.17.10.0/mhs-0.17.10.0-x86_64-freebsd15.tar.gz
+                dlHash: e095afeead43156cd745f60f566bf3888e71e6a4e945d442348596af5b40ab0b
+                dlInstallSpec: *mhs-install-spec
+              unknown_versioning: *mhs-0_17_10_0-freebsd15
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-x86_64-darwin.tar.gz
+                dlHash: faaf0e041f9cb79f06007df42f3860df37c2fda37932d828f96950ae1ad5a9d2
+                dlInstallSpec: *mhs-install-spec
+            Windows:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-x86_64-windows.tar.gz
+                dlHash: e11cbe2ada4be75fe7429951b7bf97e3d569e2cee55d5efe7d66fb0bdf7809e7
+                dlInstallSpec: &mhs-install-spec-win
+                  exeRules:
+                    - installSource: "bin/mhs.exe"
+                    - installSource: "bin/mhs-lsp.exe"
+                    - installSource: "bin/mcabal.exe"
+                    - installSource: "bin/cpphs.exe"
+                  exeSymLinked:
+                   - linkName: "mhs-${PKGVER}.exe"
+                     setName: "mhs.exe"
+                     target: "bin/mhs.exe"
+                     pVPMajorLinks: false
+                   - linkName: "mhs-lsp-${PKGVER}.exe"
+                     setName: "mhs-lsp.exe"
+                     target: "bin/mhs-lsp.exe"
+                     pVPMajorLinks: false
+                   - linkName: "mcabal-${PKGVER}.exe"
+                     setName: "mcabal.exe"
+                     target: "bin/mcabal.exe"
+                     pVPMajorLinks: false
+                  dataRules:
+                    - installPattern: ["mhs-*/**"]
+                  preserveMtimes: true
+          A_32:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-i386-linux.tar.gz
+                dlHash: 7154ced74a28093d43e82fc4124391159c69bc2e96f89f74b22f2a5a7cf1f0a1
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-x86_64-linux-musl.tar.gz
+                dlHash: 2925d8a597819f255b4035db0e7e8c244de6220a2f19b512928009a4c8a7eea9
+                dlInstallSpec: *mhs-install-spec
+          A_ARM64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-aarch64-linux.tar.gz
+                dlHash: cd558f835c5bac38cb05741fcfefcfd372b5895781d82e3418291ca6fb018b58
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-aarch64-linux-musl.tar.gz
+                dlHash: 39a2a5176dbf04f7301c5b9e236158bac1cd55a1b1dea50fd5d95f4029fdc423
+                dlInstallSpec: *mhs-install-spec
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-aarch64-darwin.tar.gz
+                dlHash: 5a10b0879e02be48c08b0d3b4b08564adeb3b88117ec596370b18802c2c6638e
+                dlInstallSpec: *mhs-install-spec
