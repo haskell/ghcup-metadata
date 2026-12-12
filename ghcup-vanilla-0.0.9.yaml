@@ -5736,6 +5736,158 @@ ghcupDownloads:
         dlHash: d12b34bd139eda5e5a078a75c3bbc4b4a079f55a374714ceba5d1b09de4b0ae4
         dlSubdir: ghc-9.12.4/testsuite
         dlUri: https://downloads.haskell.org/~ghc/9.12.4/ghc-9.12.4-testsuite.tar.xz
+    9.12.5:
+      viArch:
+        A_32:
+          Linux_Debian:
+            ( >= 10 && < 12 ): &ghc9125-i386-linux-deb10
+              dlHash: 2d64ef0c9452c80bd728d7ce14e1f53fd7d286a38a6c0888eef73fa4952bdd65
+              dlOutput: ghc-9.12.5-i386-linux-deb10.tar.xz
+              dlSubdir: ghc-9.12.5-i386-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-i386-deb10-linux.tar.xz
+            '>= 12':
+              dlHash: 014cb89c8a1879f3a552bb6e35442991d04fe14ff89e1024e2c16e764f166914
+              dlOutput: ghc-9.12.5-i386-linux-deb12.tar.xz
+              dlSubdir: ghc-9.12.5-i386-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-i386-deb12-linux.tar.xz
+            unknown_versioning: *ghc9125-i386-linux-deb10
+          Linux_Mint:
+            unknown_versioning: *ghc9125-i386-linux-deb10
+          Linux_Ubuntu:
+            unknown_versioning: *ghc9125-i386-linux-deb10
+          Linux_UnknownLinux:
+            unknown_versioning: *ghc9125-i386-linux-deb10
+        A_64:
+          Darwin:
+            unknown_versioning:
+              dlHash: aa3a3bbb19a64e61dfe6b2632a2334822fd8e3f2a953d95de81e2c3aebabc3cf
+              dlOutput: ghc-9.12.5-x86_64-darwin.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-apple-darwin
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-apple-darwin.tar.xz
+          Linux_Alpine:
+            ( >= 3.12 && < 3.20 ): &ghc9125-x86_64-linux-alpine3_12
+              dlHash: f9c402775cb45fe00d980f1fc0a7f78245bd28f075d5ea73142b835b62b0f6ce
+              dlOutput: ghc-9.12.5-x86_64-linux-alpine3_12.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-alpine3_12-linux.tar.xz
+            '>= 3.20':
+              dlHash: 27d3124e2d3560287113e9489453ef63bc6922438a55a600c72656d6fa6e7a06
+              dlOutput: ghc-9.12.5-x86_64-linux-alpine3_20.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-alpine3_20-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-alpine3_12
+          Linux_CentOS:
+            ( >= 7 && < 8 ): &ghc9125-x86_64-linux-centos7
+              dlHash: 80897c679731c77a6164d1ecc59d865fa34055d756e81d71dcbbfb96421c0830
+              dlOutput: ghc-9.12.5-x86_64-linux-centos7.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-centos7-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-centos7
+          Linux_Debian:
+            ( >= 10 && < 11 ):
+              dlHash: 4764efc5b2d2accb4465460b10fb767b1187eb8a9c27777556179c679553a0e8
+              dlOutput: ghc-9.12.5-x86_64-linux-deb10.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-deb10-linux.tar.xz
+            ( >= 11 && < 12 ): &ghc9125-x86_64-linux-deb11
+              dlHash: a04f46b2c34a065d8a6dae2083d34c113a533e9a03372aaee0a7f3e64cc5bed7
+              dlOutput: ghc-9.12.5-x86_64-linux-deb11.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-deb11-linux.tar.xz
+            < 10: &ghc9125-x86_64-linux-deb9
+              dlHash: 1682651163f128b65e93bb3ce13332f67d76c2efd3452c5d8ad0dd43cdadec2e
+              dlOutput: ghc-9.12.5-x86_64-linux-deb9.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-deb9-linux.tar.xz
+            '>= 12':
+              dlHash: 27c5c60230e7328a569d5af72692a2563fd9a7e5b9073cb1c0e4e4cc339140ac
+              dlOutput: ghc-9.12.5-x86_64-linux-deb12.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-deb12-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-deb11
+          Linux_Fedora:
+            '>= 33': &ghc9125-x86_64-linux-fedora33
+              dlHash: a6ceaa96ae2bfd071ec8a4bf38792dd0ac42d7398e8502bdb5dda622235530c1
+              dlOutput: ghc-9.12.5-x86_64-linux-fedora33.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-fedora33-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-centos7
+          Linux_Mint:
+            < 20: &ghc9125-x86_64-linux-ubuntu18_04
+              dlHash: f7d0cdb7aebcf98a683408c9aadde28d6b821045fe62299183ac23f7a9031c0c
+              dlOutput: ghc-9.12.5-x86_64-linux-ubuntu18_04.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-ubuntu18_04-linux.tar.xz
+            '>= 20': &ghc9125-x86_64-linux-ubuntu20_04
+              dlHash: d3a321c8882de00f3d22ced9dc99fa349f70e8527ca17146ef1672e3b4c5e409
+              dlOutput: ghc-9.12.5-x86_64-linux-ubuntu20_04.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-ubuntu20_04-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-ubuntu20_04
+          Linux_RedHat:
+            < 9: &ghc9125-x86_64-linux-rocky8
+              dlHash: dbd9e5b05eba226b8ddba303c127d9cfc726bfb89a21d41fdbb55a10e4d969ba
+              dlOutput: ghc-9.12.5-x86_64-linux-rocky8.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-rocky8-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-fedora33
+          Linux_Ubuntu:
+            ( >= 16 && < 18 ): *ghc9125-x86_64-linux-deb9
+            ( >= 18 && < 19 ): *ghc9125-x86_64-linux-ubuntu18_04
+            ( >= 19 && < 21 ): *ghc9125-x86_64-linux-ubuntu20_04
+            ( >= 21 ):
+              dlHash: eeb8878689a007214d1217a12067b35d41296beb0a846f576021b8206b4e0cd7
+              dlOutput: ghc-9.12.5-x86_64-linux-ubuntu22_04.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-ubuntu22_04-linux.tar.xz
+            unknown_versioning: *ghc9125-x86_64-linux-ubuntu20_04
+          Linux_UnknownLinux:
+            unknown_versioning: *ghc9125-x86_64-linux-rocky8
+          Windows:
+            unknown_versioning:
+              dlHash: 3ea2c9f3769607735088da01befb4ecc6e8da2663364dc0fbf6a7890ce5cd4ea
+              dlOutput: ghc-9.12.5-x86_64-windows.tar.xz
+              dlSubdir: ghc-9.12.5-x86_64-unknown-mingw32
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-x86_64-unknown-mingw32.tar.xz
+        A_ARM64:
+          Darwin:
+            unknown_versioning:
+              dlHash: a4e6b8bf4ca3266f9dc4678bce20185ba6b11c3e55c4bb366bc5edb4797ee5e7
+              dlOutput: ghc-9.12.5-aarch64-darwin.tar.xz
+              dlSubdir: ghc-9.12.5-aarch64-apple-darwin
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-aarch64-apple-darwin.tar.xz
+          Linux_Alpine:
+            unknown_versioning:
+              dlHash: 06dc4f99d2811980a376c0651ef3ac29f40b7515d0635b9a57111a84f8a9e78f
+              dlOutput: ghc-9.12.5-aarch64-linux-alpine3_18.tar.xz
+              dlSubdir: ghc-9.12.5-aarch64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-aarch64-alpine3_18-linux.tar.xz
+          Linux_Debian:
+            ( >= 10 && < 12 ): &ghc9125-aarch64-linux-deb10
+              dlHash: b1fe8fea69a3d19781bfc977bd6ad775792bc98c294b88f1a6cc5066d7ad38a5
+              dlOutput: ghc-9.12.5-aarch64-linux-deb10.tar.xz
+              dlSubdir: ghc-9.12.5-aarch64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-aarch64-deb10-linux.tar.xz
+            ( >= 12 ):
+              dlHash: 523430103b41ff55511e93bca61b1bb4089a3beb468731ef6ff1fd2574e1e0d9
+              dlOutput: ghc-9.12.5-aarch64-linux-deb12.tar.xz
+              dlSubdir: ghc-9.12.5-aarch64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-aarch64-deb12-linux.tar.xz
+            unknown_versioning: *ghc9125-aarch64-linux-deb10
+          Linux_UnknownLinux:
+            unknown_versioning: *ghc9125-aarch64-linux-deb10
+      viChangeLog: https://downloads.haskell.org/~ghc/9.12.5/docs/users_guide/9.12.5-notes.html
+      viReleaseDay: '2026-12-08'
+      viSourceDL:
+        dlHash: 22862dae9706c1383a4a91a5c1e2e2b00deadea61faaeb84cd199b43177ecc5b
+        dlSubdir: ghc-9.12.5
+        dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-src.tar.xz
+      viTags:
+      - base-4.12.3.0
+      viTestDL:
+        dlHash: 1410ee25bc3b0bf09982c54fb079b19fd57c93de02278a36b3c3372f7ce3fdb0
+        dlSubdir: ghc-9.12.5/testsuite
+        dlUri: https://downloads.haskell.org/~ghc/9.12.5/ghc-9.12.5-testsuite.tar.xz
     9.14.1:
       viArch:
         A_32:
