@@ -5585,12 +5585,141 @@ ghcupDownloads:
         dlSubdir: ghc-10.0.0.20261109
         dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261109/ghc-10.0.0.20261109-src.tar.xz
       viTags:
-      - LatestPrerelease
+      - Prerelease
       - base-4.23.0.0
       viTestDL:
         dlHash: dd72e7f088149c27a202ea7742d1ec6b3e50a7fe1cae3f587f8dbf7edbcbb713
         dlSubdir: ghc-10.0.0.20261109/testsuite
         dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261109/ghc-10.0.0.20261109-testsuite.tar.xz
+    10.0.0.20261210:
+      viArch:
+        A_32:
+          Linux_Alpine:
+            unknown_versioning:
+              dlHash: 9050d234ce84eac84382a4d5c6e0b2369bc979ddad3b77b348be2e9d85013e06
+              dlSubdir: ghc-10.0.0.20261210-i386-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-i386-alpine3_23-linux.tar.xz
+          Linux_Debian:
+            ( >= 11 && < 12 ): &ghc100020261210-i386-linux-deb11
+              dlHash: 044b40cbb6a84563da4e01cedca276b949f9a84bc8a35af3b1c6832082e74a55
+              dlSubdir: ghc-10.0.0.20261210-i386-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-i386-deb11-linux.tar.xz
+            ( >= 12 && < 13 ):
+              dlHash: 71d32f83bf470d1b5e25e5f23f459339d8b2f3664a5e41eff433e2647937486f
+              dlSubdir: ghc-10.0.0.20261210-i386-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-i386-deb12-linux.tar.xz
+            '>= 13':
+              dlHash: 57ef69e96e1ad92c3ad852a7decfe2fea2bba08358aba33fd87d88e9f21df3a9
+              dlSubdir: ghc-10.0.0.20261210-i386-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-i386-deb13-linux.tar.xz
+            unknown_versioning: *ghc100020261210-i386-linux-deb11
+          Linux_Mint:
+            unknown_versioning: *ghc100020261210-i386-linux-deb11
+          Linux_Ubuntu:
+            unknown_versioning: *ghc100020261210-i386-linux-deb11
+          Linux_UnknownLinux:
+            unknown_versioning: *ghc100020261210-i386-linux-deb11
+        A_64:
+          Darwin:
+            unknown_versioning:
+              dlHash: 9f77f0c07c1c86d1f4739458a70fcf302efb4c41cbdc54edf1b4e9c997ac3690
+              dlSubdir: ghc-10.0.0.20261210-x86_64-apple-darwin
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-apple-darwin.tar.xz
+          FreeBSD:
+            unknown_versioning:
+              dlHash: c17d1e2497564baf9879ce1ee9e6b274d3c56aea62ce4b4f4cb6a7c28e884e1a
+              dlSubdir: ghc-10.0.0.20261210-x86_64-portbld-freebsd
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-unknown-freebsd14.tar.xz
+          Linux_Alpine:
+            unknown_versioning:
+              dlHash: b4db37eeb64c07d83c0f21394d120ae25ef4802d3ce431ab573caf25971577b3
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-alpine3_23-linux.tar.xz
+          Linux_CentOS:
+            ( >= 8 && < 9 ): &ghc100020261210-x86_64-linux-rocky8
+              dlHash: b8e48a860d1e822c7dca0c536d9aa7092802a8ef14dbf081da501d9580e6cc9b
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-rocky8-linux.tar.xz
+            unknown_versioning: *ghc100020261210-x86_64-linux-rocky8
+          Linux_Debian:
+            ( >= 12 && < 13 ):
+              dlHash: 45efbb923d79e281e51ff01e70586f5542012daee1cd09f95db3721ca5f3ae47
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-deb12-linux.tar.xz
+            < 12: &ghc100020261210-x86_64-linux-deb11
+              dlHash: f180afd1cf6e216f5fb76ad0e97275539a39885c2df4c2460fb8136e7cb0f6ea
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-deb11-linux.tar.xz
+            '>= 13':
+              dlHash: 0da8f6c2a9e2b9be59c5d3b9fbbfc2b0007185c563ffadfc320ee70d86e2efd7
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-deb13-linux.tar.xz
+            unknown_versioning: *ghc100020261210-x86_64-linux-deb11
+          Linux_Fedora:
+            '>= 43':
+              dlHash: addc98449717b9a612a1bb8d541e2b4f57b39df31a8d329ecbe9cbc49b4cd32c
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-fedora43-linux.tar.xz
+            unknown_versioning: *ghc100020261210-x86_64-linux-rocky8
+          Linux_Mint:
+            < 24: &ghc100020261210-x86_64-linux-ubuntu22_04
+              dlHash: 2797cb148f010c510cfffd170a5e094df319d877b28fe7980b99b72e74ed1821
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-ubuntu22_04-linux.tar.xz
+            '>= 24': &ghc100020261210-x86_64-linux-ubuntu24_04
+              dlHash: 5954cc67d6c8da406b24fa6d109d176e4ae0df5c0ebd65a6b9e6e5a2a3b59d26
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-ubuntu24_04-linux.tar.xz
+            unknown_versioning: *ghc100020261210-x86_64-linux-ubuntu22_04
+          Linux_RedHat:
+            unknown_versioning: *ghc100020261210-x86_64-linux-rocky8
+          Linux_Ubuntu:
+            ( < 24  ): *ghc100020261210-x86_64-linux-ubuntu22_04
+            ( >= 24 ): *ghc100020261210-x86_64-linux-ubuntu24_04
+            unknown_versioning: *ghc100020261210-x86_64-linux-ubuntu22_04
+          Linux_UnknownLinux:
+            unknown_versioning: *ghc100020261210-x86_64-linux-rocky8
+          Windows:
+            unknown_versioning:
+              dlHash: 8387f65439015c06ef891f9f8d7dbdc3909458f6500169002d2662f657cdc06c
+              dlSubdir: ghc-10.0.0.20261210-x86_64-unknown-mingw32
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-x86_64-unknown-mingw32.tar.xz
+        A_ARM64:
+          Darwin:
+            unknown_versioning:
+              dlHash: a5a3afe260f602a1090cb367e832fc71bd49c0fbba8ad308185c29726428cfbb
+              dlSubdir: ghc-10.0.0.20261210-aarch64-apple-darwin
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-aarch64-apple-darwin.tar.xz
+          Linux_Alpine:
+            unknown_versioning:
+              dlHash: 83232fa2d80a87b5387f661d41452b0ace94c31956ef0f222eb615d97be48d0f
+              dlSubdir: ghc-10.0.0.20261210-aarch64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-aarch64-alpine3_23-linux.tar.xz
+          Linux_Debian:
+            ( >= 11 && < 12 ): &ghc100020261210-aarch64-linux-deb11
+              dlHash: e745e21405483a21019d47a359a26d984b83f3817350d8a7da51cd001b9dff6f
+              dlSubdir: ghc-10.0.0.20261210-aarch64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-aarch64-deb11-linux.tar.xz
+            ( >= 12 ):
+              dlHash: f6d263d1a88bc4334c91d31f2693a2451a609d9e2bc15abd66ab0877c8a41ca7
+              dlSubdir: ghc-10.0.0.20261210-aarch64-unknown-linux
+              dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-aarch64-deb12-linux.tar.xz
+            unknown_versioning: *ghc100020261210-aarch64-linux-deb11
+          Linux_UnknownLinux:
+            unknown_versioning: *ghc100020261210-aarch64-linux-deb11
+      viChangeLog: https://downloads.haskell.org/~ghc/10.0.0.20261210/docs/users_guide/10.0.1-notes.html
+      viReleaseDay: '2026-12-10'
+      viSourceDL:
+        dlHash: c60c6d4e20c6398b32ceb15602c86e70164e93e287d4807a9bfcec3e5fe04efc
+        dlSubdir: ghc-10.0.0.20261210
+        dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-src.tar.xz
+      viTags:
+      - LatestPrerelease
+      - base-4.23.0.0
+      viTestDL:
+        dlHash: d0927b59236283b1e13d398d8ca4e44a082ed675b372db017a9bce305b054f4e
+        dlSubdir: ghc-10.0.0.20261210/testsuite
+        dlUri: https://downloads.haskell.org/~ghc/10.0.0.20261210/ghc-10.0.0.20261210-testsuite.tar.xz
   Stack:
     2.9.2.1:
       viTags:
