@@ -11844,9 +11844,7 @@ ghcupDownloads:
       toolLicense: "Apache-2.0"
     toolVersions:
       0.17.10.0:
-        viTags:
-        - Latest
-        - Recommended
+        viTags: []
         viChangeLog: https://github.com/augustss/MicroHs/blob/master/RELEASE-v0.17.0.0.md
         viArch:
           A_64:
@@ -11944,4 +11942,64 @@ ghcupDownloads:
               unknown_versioning:
                 dlUri: https://github.com/augustss/MicroHs/releases/download/v0.17.10.0/mhs-0.17.10.0-aarch64-darwin.tar.gz
                 dlHash: 5a10b0879e02be48c08b0d3b4b08564adeb3b88117ec596370b18802c2c6638e
+                dlInstallSpec: *mhs-install-spec
+      0.18.0.1:
+        viTags:
+        - Latest
+        - Recommended
+        viChangeLog: https://github.com/augustss/MicroHs/blob/master/RELEASE-v0.18.0.0.md
+        viArch:
+          A_64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-x86_64-linux.tar.gz
+                dlHash: 2868916bbfd8292cba3d2e5c372947a6228df81f821811b173c8f3059c2cb798
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-x86_64-linux-musl.tar.gz
+                dlHash: 52dd7e2c2a18f1c6078eb740c8df005668df43221a208e9d366669abaa131ed3
+                dlInstallSpec: *mhs-install-spec
+            FreeBSD:
+              '>= 15': &mhs-0_18_0_1-freebsd15
+                dlUri: https://downloads.haskell.org/~ghcup/unofficial-bindists/mhs/0.18.0.1/mhs-0.18.0.1-x86_64-freebsd15.tar.gz
+                dlHash: 6498abdb78fbdad6f855a4090014dc9b353f75b8d7e8fd5d6fbd9d4e166eb25c
+                dlInstallSpec: *mhs-install-spec
+              unknown_versioning: *mhs-0_18_0_1-freebsd15
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-x86_64-darwin.tar.gz
+                dlHash: a6d98cdeb0190fe36cc43d67525ff7a45ef28ca3eafff62f53f47dad4f833da0
+                dlInstallSpec: *mhs-install-spec
+            Windows:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-x86_64-windows.tar.gz
+                dlHash: 4476ca32127f29c1b1f9d029173fb4e753f7dcb9588aa1424be2991d539e6956
+                dlInstallSpec: *mhs-install-spec-win
+          A_32:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-i386-linux.tar.gz
+                dlHash: a34a60d98f94c487527a18d0eccb52593897784e40ce5045103e6c0892f4648a
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-x86_64-linux-musl.tar.gz
+                dlHash: 52dd7e2c2a18f1c6078eb740c8df005668df43221a208e9d366669abaa131ed3
+                dlInstallSpec: *mhs-install-spec
+          A_ARM64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-aarch64-linux.tar.gz
+                dlHash: 8626fccf4fe34011d18ee3f285b33eb49c8ab5ba4f74147999463ebe33329266
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-aarch64-linux-musl.tar.gz
+                dlHash: 0e09af237bdd1a51f704f6333a8989ae8a25973d5fc4c0cc0475fd5c5ba9cc7d
+                dlInstallSpec: *mhs-install-spec
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-aarch64-darwin.tar.gz
+                dlHash: 0dbe266046a09cb609b9f19b2a29382f9b3c65d88f838da82dae729a32da855d
                 dlInstallSpec: *mhs-install-spec
