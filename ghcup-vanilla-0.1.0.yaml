@@ -10172,9 +10172,7 @@ ghcupDownloads:
                 dlInstallSpec: &hdb-install-spec1
                   exeRules:
                     - installSource: "hdb"
-                      installDest: "hdb"
                     - installSource: "bin/hdb"
-                      installDest: "bin/hdb"
                   exeSymLinked:
                     - linkName: "hdb-${PKGVER}"
                       pVPMajorLinks: false
