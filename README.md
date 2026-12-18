@@ -75,6 +75,10 @@ For HLS:
 - [wz1000](https://github.com/wz1000)
 - [michaelpj](https://github.com/michaelpj)
 
+For HDB:
+- [alt-romes](https://github.com/alt-romes)
+- [Saizan](https://github.com/Saizan)
+
 ### Other channels
 
 Other channels are maintained in collaboration.
@@ -131,4 +135,3 @@ Some of the failures are expected (e.g. armv7 on GHC).
 An introduction into GHCup can be found in this presentation: https://www.haskell.org/ghcup/talks/Zurihac2024/GHCup.html
 
 You can also join the [Matrix channel](https://matrix.to/#/#ghcup:matrix.org) if you need help.
-
