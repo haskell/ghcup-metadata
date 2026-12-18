@@ -11944,9 +11944,7 @@ ghcupDownloads:
                 dlHash: 5a10b0879e02be48c08b0d3b4b08564adeb3b88117ec596370b18802c2c6638e
                 dlInstallSpec: *mhs-install-spec
       0.18.0.1:
-        viTags:
-        - Latest
-        - Recommended
+        viTags: []
         viChangeLog: https://github.com/augustss/MicroHs/blob/master/RELEASE-v0.18.0.0.md
         viArch:
           A_64:
@@ -12003,3 +12001,69 @@ ghcupDownloads:
                 dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.0.1/mhs-0.18.0.1-aarch64-darwin.tar.gz
                 dlHash: 0dbe266046a09cb609b9f19b2a29382f9b3c65d88f838da82dae729a32da855d
                 dlInstallSpec: *mhs-install-spec
+      0.18.2.0:
+        viTags:
+        - Latest
+        - Recommended
+        viChangeLog: https://github.com/augustss/MicroHs/blob/master/RELEASE-v0.18.0.0.md
+        viArch:
+          A_64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-x86_64-linux.tar.gz
+                dlHash: 37d949a59e0358fb50b36fa1e9af60cc55968ad155056481832f4b12608864d1
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-x86_64-linux-musl.tar.gz
+                dlHash: eaf48a0653034ec18b9acc9eae728e3a67db0762505ca28d7179e68471c9f9a3
+                dlInstallSpec: *mhs-install-spec
+            FreeBSD:
+              '>= 15': &mhs-0_18_2_0-freebsd15
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-x86_64-freebsd.tar.gz
+                dlHash: 41c3575b9711781cd9f26017fd57284bbdf6a02df129d8d9f2cf39317cd827a8
+                dlInstallSpec: *mhs-install-spec
+              unknown_versioning: *mhs-0_18_2_0-freebsd15
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-x86_64-darwin.tar.gz
+                dlHash: 583946738cdcc977cd7b00b94dc1598c764f8cab959bb4499eea4c5740d5a25b
+                dlInstallSpec: *mhs-install-spec
+            Windows:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-x86_64-windows.tar.gz
+                dlHash: cb7e158acb204bf06bf950e87ccc5d84ec65a8607bb90d631c3d8932dc4bbcc5
+                dlInstallSpec: *mhs-install-spec-win
+          A_32:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-i386-linux.tar.gz
+                dlHash: 0fd2f5aa2096f983474aa4513cef816dd77b8f8b14352af2645861bcab3ed587
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-x86_64-linux-musl.tar.gz
+                dlHash: eaf48a0653034ec18b9acc9eae728e3a67db0762505ca28d7179e68471c9f9a3
+                dlInstallSpec: *mhs-install-spec
+          A_ARM64:
+            Linux_UnknownLinux:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-aarch64-linux.tar.gz
+                dlHash: e2c7adf3b03dbab96f6616e3198e69d586fb1c9f5582878652a0e229964dc920
+                dlInstallSpec: *mhs-install-spec
+            Linux_Alpine:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-aarch64-linux-musl.tar.gz
+                dlHash: 470c7af221d1fa3dd890741249222050b87af13bfa4c72907b88e0a00ab913b1
+                dlInstallSpec: *mhs-install-spec
+            Darwin:
+              unknown_versioning:
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-aarch64-darwin.tar.gz
+                dlHash: 179bb994a0291c086efd7e9e2b34f0341fa69feb93b0f175c3a9738ffa552a9b
+                dlInstallSpec: *mhs-install-spec
+            FreeBSD:
+              '>= 15': &mhs-0_18_2_0-freebsd15-aarch64
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v0.18.2.0/mhs-0.18.2.0-aarch64-freebsd.tar.gz
+                dlHash: 58ecfea86fe0d7fa76b7cf1e2a5bb347bf2dd7e3cd71930169e49f6f85eb4b0e
+                dlInstallSpec: *mhs-install-spec
+              unknown_versioning: *mhs-0_18_2_0-freebsd15-aarch64
