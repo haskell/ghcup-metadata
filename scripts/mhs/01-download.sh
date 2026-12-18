@@ -20,6 +20,6 @@ fi
 
 (>&2 echo "=========================
 Now run:
-  sh ./scripts/mhs/02-build-freebsd.sh "${RELEASE}"
+  bash ./scripts/mhs/02-create-yaml.sh "${RELEASE}"
 ")
 

@@ -34,8 +34,8 @@ cat <<EOF > /dev/stdout
                 dlInstallSpec: *mhs-install-spec
             FreeBSD:
               '>= 15': &mhs-${YAML_VER}-freebsd15
-                dlUri: https://downloads.haskell.org/~ghcup/unofficial-bindists/mhs/${RELEASE_VER}/mhs-${RELEASE_VER}-x86_64-freebsd15.tar.gz
-                dlHash: $(get_sha "MicroHs-${RELEASE_VER}/dist/mhs-${RELEASE_VER}-x86_64-freebsd15.tar.gz")
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v${RELEASE_VER}/mhs-${RELEASE_VER}-x86_64-freebsd.tar.gz
+                dlHash: $(get_sha "mhs-${RELEASE_VER}-x86_64-freebsd.tar.gz")
                 dlInstallSpec: *mhs-install-spec
               unknown_versioning: *mhs-${YAML_VER}-freebsd15
             Darwin:
@@ -75,10 +75,15 @@ cat <<EOF > /dev/stdout
                 dlUri: https://github.com/augustss/MicroHs/releases/download/v${RELEASE_VER}/mhs-${RELEASE_VER}-aarch64-darwin.tar.gz
                 dlHash: $(get_sha "mhs-${RELEASE_VER}-aarch64-darwin.tar.gz")
                 dlInstallSpec: *mhs-install-spec
+            FreeBSD:
+              '>= 15': &mhs-${YAML_VER}-freebsd15-aarch64
+                dlUri: https://github.com/augustss/MicroHs/releases/download/v${RELEASE_VER}/mhs-${RELEASE_VER}-aarch64-freebsd.tar.gz
+                dlHash: $(get_sha "mhs-${RELEASE_VER}-aarch64-freebsd.tar.gz")
+                dlInstallSpec: *mhs-install-spec
+              unknown_versioning: *mhs-${YAML_VER}-freebsd15-aarch64
 EOF
 
 (>&2 echo "=========================
-Now run:
-  sh ./scripts/mhs/04-upload-bindists.sh ${RELEASE} <dl-user>@<dl-url> -P <port>
+All done!
 ")
 
