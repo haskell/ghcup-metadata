@@ -808,6 +808,7 @@ ghcupDownloads:
             Darwin:
               unknown_versioning:
                 dlUri: https://github.com/meta/buck2/releases/download/2026-12-01/buck2-aarch64-apple-darwin.zst
+                dlOutput: buck2-aarch64-apple-darwin-2026.12.01.zst
                 dlHash: 4bc5ccbb9bb5362391b5009735e6afb30f59b3b22407ddaf5819b566d678f937
                 dlInstallSpec:
                   exeRules:
