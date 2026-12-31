@@ -9599,9 +9599,7 @@ ghcupDownloads:
               dlSubdir: haskell-language-server-2.14.0.0
               dlHash: 934ce8d82ef53ac2f649dbd0535d4d9c059d8e2a90c71ea41b97929e00f6e462
     2.15.0.0:
-      viTags:
-        - Latest
-        - Recommended
+      viTags: []
       viChangeLog: https://github.com/haskell/haskell-language-server/blob/master/ChangeLog.md#21500
       viPostInstall: *hls-post-install
       viSourceDL:
@@ -9692,6 +9690,100 @@ ghcupDownloads:
               dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.15.0.0/haskell-language-server-2.15.0.0-aarch64-apple-darwin.tar.xz
               dlSubdir: haskell-language-server-2.15.0.0
               dlHash: 505e9800c4c5cac0ece4e04a89f66105524c3b0df0e185931ba47ad41a78b95c
+    2.16.0.0:
+      viTags:
+        - Latest
+        - Recommended
+      viChangeLog: https://github.com/haskell/haskell-language-server/blob/master/ChangeLog.md#21600
+      viPostInstall: *hls-post-install
+      viSourceDL:
+        dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-src.tar.gz
+        dlSubdir: haskell-language-server-2.16.0.0
+        dlHash: 924428b6018697be1fbbde14c64ee00b7a1ca0da0d3a987d6578a066dff4a5db
+      viArch:
+        A_64:
+          Linux_Debian:
+            '< 11':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-deb10.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: fae6f2edb49ded17a9f1d2b51e4d1a3fb6bc9728960543ffbefb6f7ff2c243f8
+            '(>= 11 && < 12)': &hls-21600-64-deb11
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-deb11.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: f4de79b2e0db4e0a4261f790df197008f7daf8cbf876c0640f8c7af8c00cf4de
+            '(>= 12 && < 13)':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-deb12.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 212f27f1d2cffb0b47a530079c0435dd42ff5f7b300b4400aa048320e193e3ee
+            '>= 13':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-deb13.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 52de0e0fecff1c01cca85b974f02a5705fd40d16145581fd8f1b063468e2ca12
+            unknown_versioning: *hls-21600-64-deb11
+          Linux_Ubuntu:
+            '( >= 20 && < 22 )':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-ubuntu2004.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 36f113da2e14434a5e8408ae1397252e24c45cc323ac6f53e7390058c532eb97
+            '( >= 22 && < 24 )': &hls-21600-64-ubuntu22
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-ubuntu2204.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 6f614b86537d06d59f52394f78b0d1193f39014d3dae492f3ea662b1d4be72f9
+            '>= 24':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-ubuntu2404.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 1fe446d65eb6820fd66bc811f39c4def6c57a7985e776b3e7026d6c5425b0883
+            unknown_versioning: *hls-21600-64-ubuntu22
+          Linux_Mint:
+            '(>= 20 && < 21)':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-mint202.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 0b34e36baf732af342dfa921988952e6ba47b0c624fa6cad8658f604a349e778
+            '(>= 21 && < 22)':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-mint213.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 57c226689f01174060ed748eccef5e0b2dc589a1bc96fc0e678165b235989653
+            '>= 22':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-mint222.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 9907a240744aa5c6adeaabeb2820c83e0d6693b1999ece08891c95b40a2fa4bb
+          Linux_UnknownLinux:
+            unknown_versioning: &hls-21600-64-unknown
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-unknown.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 9b31f607e9aee220ddfbcb041c16225c3cb6e2e929d3c6a1c87862247737d5fb
+          Linux_Fedora:
+            '(>= 33 && < 40)':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-fedora33.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: cedd697586523fe14f5c1fbef8785f9688d767642c48ba4eb0e3c167749d86e8
+            '>= 40':
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-linux-fedora40.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: a03c734e53e7d7429bf78bfb50751bfbcc63a48a530673c4bec8a5029fb5892e
+            unknown_versioning: *hls-21600-64-unknown
+          Linux_RedHat:
+            unknown_versioning: *hls-21600-64-unknown
+          Darwin:
+            unknown_versioning:
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-apple-darwin.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 154ce6a29e8b1c57de7f8964c2139c68e12cc2d94d04b59194e75ff660aad3be
+          Windows:
+            unknown_versioning:
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-x86_64-mingw64.zip
+              dlHash: a436c473fcee540d1e0f12b92243da52e926ac195a5e89302f0339a432349f62
+        A_ARM64:
+          Linux_UnknownLinux:
+            unknown_versioning:
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-aarch64-linux-ubuntu2204.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: 9628471f7dba71a11db2b647f46124f790252d57828789af9249d48d66ceb40a
+          Darwin:
+            unknown_versioning:
+              dlUri: https://downloads.haskell.org/~hls/haskell-language-server-2.16.0.0/haskell-language-server-2.16.0.0-aarch64-apple-darwin.tar.xz
+              dlSubdir: haskell-language-server-2.16.0.0
+              dlHash: a520eef7462baf5125133f76dddedcf12b256df2f981a1255dd30897d9953572
   Stack:
     2.5.1:
       viTags:
